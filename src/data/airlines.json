@@ -1,0 +1,9 @@
+[
+  { "id": "mahan", "name": "ماهان", "iata": "W5" },
+  { "id": "iranair", "name": "ایران‌ایر", "iata": "IR" },
+  { "id": "aseman", "name": "آسمان", "iata": "EP" },
+  { "id": "qeshm", "name": "قشم‌ایر", "iata": "QB" },
+  { "id": "kishair", "name": "کیش‌ایر", "iata": "Y9" },
+  { "id": "zagros", "name": "زاگرس", "iata": "ZV" },
+  { "id": "caspian", "name": "کاسپین", "iata": "RV" }
+]
