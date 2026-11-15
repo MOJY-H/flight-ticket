@@ -1,8 +1,47 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #050505;
+  --foreground: #f8f6f6;
+  /* Colors */
+  --color-primary: #1b4db3;
+  --color-primary-50: #eaf0fc;
+  --color-accent: #c2410c;
+  --color-success: #15803d;
+  --color-danger: #b91c1c;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-line: #e2e8f0;
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+
+  /* Type (size / weight) */
+  --fs-page-title: 28px;
+  --fw-page-title: 800;
+  --fs-section: 20px;
+  --fw-section: 800;
+  --fs-body: 16px;
+  --fw-body: 400;
+  --fs-label: 14px;
+  --fw-label: 600;
+  --fs-caption: 13px;
+  --fw-caption: 400;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Radius */
+  --radius-sm: 8px; /* small fields */
+  --radius-md: 12px; /* buttons, inputs */
+  --radius-lg: 16px; /* cards */
+  --radius-full: 9999px; /* chips, avatars */
+
+  --tap-min: 44px;
 }
 
 @theme inline {
@@ -12,15 +51,14 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-bg);
+  color: var(--background);
 }
