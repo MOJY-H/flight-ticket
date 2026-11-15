@@ -24,7 +24,19 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       dir="rtl"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body>{children}</body>
+      <body>
+        <section className=" flex justify-between px-16 py-2.5 max-sm:hidden">
+          <div className='flex'>
+            <h1 className='font-bold text-[var(--fs-body)] self-center'> پرواز من </h1>
+          </div>
+          <div className="flex gap-4">
+            <button className="cursor-pointer"> پرواز ها </button>
+            <button className="cursor-pointer"> سفر های من </button>
+            <button className='cursor-pointer border border-[var(--color-line)] p-[var(--space-2)] rounded-[var(--radius-22px)]'> ورود / ثبت نام </button>
+          </div>
+        </section>
+        {children}
+      </body>
     </html>
   );
 }
