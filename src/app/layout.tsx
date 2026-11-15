@@ -13,7 +13,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${myFont.className} h-full antialiased`}
     >
       <body className={`${myFont.className}`}>
-        <section className=" flex justify-between px-16 py-2.5 max-sm:hidden">
+        <section className=" flex mx-auto justify-between w-[90%] py-2.5 max-sm:hidden">
           <div className='flex'>  
             <h1 className='font-bold text-[var(--fs-body)] self-center'> پرواز من </h1>
           </div>

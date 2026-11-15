@@ -1,11 +1,14 @@
 import '@/app/globals.css'
+import { BriefcaseIcon, PlaneIcon, ShoppingBasketIcon, User2Icon } from 'lucide-react';
+import Image from 'next/image';
+
 
 export default function Home() {
   return (
     <>
-      <div >
+      <div className='flex flex-col gap-75' >
 
-        <section className={`relative bg-(--color-primary)`}>
+        <section className={`relative bg-(--color-primary) `}>
 
           <div className={`hidden max-sm:flex -mb-8 pt-5 px-4`}>
             <h1 className={`font-bold text-2xl text-(--color-line)`}> پرواز من </h1>
@@ -48,6 +51,22 @@ export default function Home() {
 
         </section>
 
+        <div className={`hidden max-sm:flex z-99 bg-(--color-bg) fixed bottom-0 w-full justify-evenly border border-(--color-line) p-2`}>
+          <section className='flex flex-col'>
+            <div className='flex flex-1'> <PlaneIcon width={50} /> </div>
+            <div className='flex flex-1 text-sm self-center'> پرواز ها </div>
+          </section>  
+          <section className='flex flex-col'>
+            <div className='flex flex-1 self-center'> <BriefcaseIcon width={50} /> </div>
+            <div className='flex flex-1 text-sm self-center'> سفر های من </div>
+          </section>
+          <section className='flex flex-col'>
+            <div className='flex flex-1'> <User2Icon width={50} /> </div>
+            <div className='flex flex-1 text-sm self-center'> پروفایل </div>
+          </section>
+        </div>
+
+        <p className='flex self-center w-[90%]'>لورم ایپسوم، اندوه، آمت کنسکتتور آدیپیسیسینگ الیت. دردها و ضروریات گفته شده، خطای زندگی هستند، و نه، که چیزی جز این را دفع نمی‌کنند، لذت‌ها فاسد می‌شوند و به خاطر چاپلوسی متهم می‌شوند! آن لذتی که از پی می‌آید، کمترین زمان را برای هر کسی رد می‌کند. لذت در رد کردن دلخوری درست جایی است که مخترع هرگز کار نمی‌کند، که خود درد یا کدام گزینه است و. بروز، نرمی، تحمل راحتی، ضروریات، بدن واقعی، اینها از زمان پرواز ما، حقیقت عاقلانه، به راحتی به دست آوردن زمان ما منجر می‌شود و. بنابراین زمان مخترع است! چرا آنها سقوط می‌کنند که کدام معمار؟ برای پر زحمت اما تحقیرآمیز، از متهم کنندگان، تمایز، مگر اینکه اینها که ما از دلخوری آسان لذت می‌بریم فاسد باشند؟</p>
       </div>
     </>
   );
