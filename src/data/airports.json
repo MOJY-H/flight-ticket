@@ -1,0 +1,8 @@
+[
+  { "code": "THR", "city": "تهران", "cityEn": "Tehran", "name": "فرودگاه مهرآباد" },
+  { "code": "MHD", "city": "مشهد", "cityEn": "Mashhad", "name": "فرودگاه شهید هاشمی‌نژاد" },
+  { "code": "SYZ", "city": "شیراز", "cityEn": "Shiraz", "name": "فرودگاه شهید دستغیب" },
+  { "code": "IFN", "city": "اصفهان", "cityEn": "Isfahan", "name": "فرودگاه شهید بهشتی" },
+  { "code": "KIH", "city": "کیش", "cityEn": "Kish", "name": "فرودگاه بین‌المللی کیش" },
+  { "code": "TBZ", "city": "تبریز", "cityEn": "Tabriz", "name": "فرودگاه شهید مدنی" }
+]

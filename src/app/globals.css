@@ -3,6 +3,38 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+    /* Colors */
+  --color-primary: #1B4DB3;
+  --color-primary-50: #EAF0FC;
+  --color-accent: #C2410C;
+  --color-success: #15803D;
+  --color-danger: #B91C1C;
+  --color-ink: #0F172A;
+  --color-muted: #475569;
+  --color-line: #E2E8F0;
+  --color-bg: #F5F7FB;
+  --color-surface: #FFFFFF;
+
+  /* Type (size / weight) */
+  --fs-page-title: 28px;  --fw-page-title: 800;
+  --fs-section: 20px;     --fw-section: 800;
+  --fs-body: 16px;        --fw-body: 400;
+  --fs-label: 14px;       --fw-label: 600;
+  --fs-caption: 13px;     --fw-caption: 400;
+
+  /* Spacing */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px;
+  --space-4: 16px; --space-5: 24px; --space-6: 32px;
+  --space-7: 10px;
+
+  /* Radius */
+  --radius-sm: 8px;   /* small fields */
+  --radius-md: 12px;  /* buttons, inputs */
+  --radius-lg: 16px;  /* cards */
+  --radius-full: 9999px; /* chips, avatars */
+  --radius-22px: 22px;
+
+  --tap-min: 44px;
 }
 
 @theme inline {
@@ -20,7 +52,7 @@
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-bg);
+  color: var(--color-ink); 
   font-family: Arial, Helvetica, sans-serif;
 }
